@@ -1,0 +1,22 @@
+{
+  "name": "bens-list",
+  "version": "0.6.0",
+  "license": "Apache-2.0",
+  "repository": "https://github.com/benjithedalilama/bens-list-claude",
+  "description": "Tap into a global network of restaurants scouted and vetted by food nerds around the world, chiefly Ben Imadali. Ben’s spent 10+ years on the ground, eating his way from one neighborhood to the next and cutting through the noise to find the best food for your money.",
+  "author": {
+    "name": "Ben Imadali",
+    "email": "ben.imadali+benslist@gmail.com"
+  },
+  "homepage": "https://www.benslist.food",
+  "keywords": [
+    "restaurants",
+    "food",
+    "maps",
+    "travel"
+  ],
+  "icon": "./assets/dumpling.png",
+  "supportUrl": "https://www.benslist.food/plugin/support",
+  "privacyPolicyUrl": "https://www.benslist.food/plugin/privacy",
+  "termsOfServiceUrl": "https://www.benslist.food/plugin/terms"
+}

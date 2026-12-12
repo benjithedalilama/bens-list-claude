@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "bens-list": {
+      "type": "http",
+      "url": "https://www.benslist.food/mcp/claude"
+    }
+  }
+}
