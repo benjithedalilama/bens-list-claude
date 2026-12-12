@@ -15,7 +15,9 @@
     "maps",
     "travel"
   ],
-  "icon": "./assets/dumpling.png",
+  "displayName": "Ben’s List",
+  "documentationUrl": "https://www.benslist.food/plugin/claude",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://www.benslist.food/plugin/support",
   "privacyPolicyUrl": "https://www.benslist.food/plugin/privacy",
   "termsOfServiceUrl": "https://www.benslist.food/plugin/terms"
