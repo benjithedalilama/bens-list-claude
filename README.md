@@ -1,17 +1,26 @@
 # Ben’s List
 
-Find a restaurant and see what to order. Ben Imadali has spent 10+ years eating his way around the world and asking local food nerds where to get the best meal for the money. **Vetted** means Ben has eaten there. **Want to go** means someone put it on his radar.
+**“I’m in the mood for some banging Chinese food in San Francisco’s Chinatown. Where should I go and what should I order?”**
 
-## Try asking
+Give Claude a craving and a neighborhood. Start with one of Ben’s picks, then use **Details** for similar spots or **View on map** to explore nearby.
 
-- Find me a dim sum spot Ben has tried in San Francisco. What should I order?
-- Show me a map of ramen spots Ben has tried in Tokyo.
-- I like L’Industrie Pizzeria in Williamsburg. Where else nearby has Ben eaten pizza?
+**[Buy Ben a meal ↗](https://www.benslist.food/donate?ref=claude)** · Ben’s List is free. Optional tips keep it running.
 
-In an interactive chat, use **Details** for similar spots or **View on map** to explore nearby. Text-only chats show the recommendation and a link.
+## Try these next
+
+- What else is good within walking distance?
+- Map late-night ramen in Tokyo.
+- What’s on Ben’s Want to go list in Mexico City?
+- I tried that place. Can I send Ben a private note?
+
+**Vetted** means Ben has eaten there and wants to go back. **Want to go** means he hasn’t tried it yet. Text-only chats show the pick and a link.
 
 ## Data and limitations
 
-The read-only connector receives the search terms, areas, filters and restaurant identifiers needed to answer your request. A neighborhood is enough. Leave private information out of searches. Coverage varies, and hours and menus can change. The plugin cannot book tables, take orders or process payments. Ben’s List is free and funded only by optional website donations.
+Searches share the relevant food preferences, area, filters and restaurant identifiers with Ben’s List. A neighborhood is enough. Leave sensitive details out of searches and notes.
 
-[Support](https://www.benslist.food/plugin/support) · [Privacy](https://www.benslist.food/plugin/privacy) · [Terms](https://www.benslist.food/plugin/terms)
+You can send Ben private feedback about a restaurant or the list itself. Claude asks you to confirm the subject and exact message first. Ben’s List stores your note privately. Restaurants don’t receive it.
+
+Coverage varies, and hours and menus can change. The plugin cannot book tables, take orders or process payments.
+
+[Guide](https://www.benslist.food/plugin/claude) · [Support](https://www.benslist.food/plugin/support) · [Privacy](https://www.benslist.food/plugin/privacy) · [Terms](https://www.benslist.food/plugin/terms)
